@@ -7,11 +7,7 @@
     "url": "https://github.com/goto-bus-stop/scope-analyzer/issues"
   },
   "dependencies": {
-    "array-from": "^2.1.1",
     "dash-ast": "^2.0.1",
-    "es6-map": "^0.1.5",
-    "es6-set": "^0.1.5",
-    "es6-symbol": "^3.1.1",
     "estree-is-function": "^1.0.0",
     "get-assigned-identifiers": "^1.1.0"
   },
@@ -48,5 +44,8 @@
     "lint": "standard",
     "tests-only": "tape -r ./test/_init.js test/index.js",
     "test": "npm run lint && npm run tests-only"
+  },
+  "engines": {
+    "node": ">=20"
   }
 }
