@@ -51,7 +51,7 @@ Scope.prototype.getReferences = function (name) {
 }
 
 Scope.prototype.getUndeclaredNames = function () {
-  return Array.From(this.undeclaredBindings.keys())
+  return Array.from(this.undeclaredBindings.keys())
 }
 
 Scope.prototype.forEach = function () {
